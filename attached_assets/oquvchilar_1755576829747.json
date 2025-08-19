@@ -1,0 +1,451 @@
+{
+  "1-A": {
+    "class": "1",
+    "classname": "1A",
+    "classCount": 33,
+    "teacherName": "Oripova Nilufar'"
+  },
+  "1-B": {
+    "class": "1",
+    "classname": "1B",
+    "classCount": 31,
+    "teacherName": "KarimovaNafisa'"
+  },
+  "1-D": {
+    "class": "1",
+    "classname": "1D",
+    "classCount": 36,
+    "teacherName": "YuldashevaMunavvar'"
+  },
+  "1-E": {
+    "class": "1",
+    "classname": "1E",
+    "classCount": 35,
+    "teacherName": "AxmedovaShirin'"
+  },
+  "1-G": {
+    "class": "1",
+    "classname": "1G",
+    "classCount": 23,
+    "teacherName": "EminovaMuazzam'"
+  },
+  "1-J": {
+    "class": "1",
+    "classname": "1J",
+    "classCount": 31,
+    "teacherName": "NasriddinovaKarima'"
+  },
+  "1-V": {
+    "class": "1",
+    "classname": "1V",
+    "classCount": 26,
+    "teacherName": "AbduraxmonovaDildora'"
+  },
+  "2-A": {
+    "class": "2",
+    "classname": "2A",
+    "classCount": 35,
+    "teacherName": "Yusupova Ibodat'"
+  },
+  "2-B": {
+    "class": "2",
+    "classname": "2B",
+    "classCount": 32,
+    "teacherName": "AlixonovaDiloram.'"
+  },
+  "2-E": {
+    "class": "2",
+    "classname": "2E",
+    "classCount": 32,
+    "teacherName": "Tojiboyeva Dilnoza'"
+  },
+  "2-G": {
+    "class": "2",
+    "classname": "2G",
+    "classCount": 31,
+    "teacherName": "MadaminovaMohira.'"
+  },
+  "2-I": {
+    "class": "2",
+    "classname": "2I",
+    "classCount": 30,
+    "teacherName": "YuldashevaSHaxnoza.'"
+  },
+  "2-J": {
+    "class": "2",
+    "classname": "2J",
+    "classCount": 31,
+    "teacherName": "'"
+  },
+  "2-V": {
+    "class": "2",
+    "classname": "2V",
+    "classCount": 28,
+    "teacherName": "Boboyeva Dildora.'"
+  },
+  "3-A": {
+    "class": "3",
+    "classname": "3A",
+    "classCount": 31,
+    "teacherName": "Tojiboyeva Ozoda'"
+  },
+  "3-B": {
+    "class": "3",
+    "classname": "3B",
+    "classCount": 32,
+    "teacherName": "ImomovaHilola.'"
+  },
+  "3-D": {
+    "class": "3",
+    "classname": "3D",
+    "classCount": 32,
+    "teacherName": "AlimovaRaxima.'"
+  },
+  "3-E": {
+    "class": "3",
+    "classname": "3E",
+    "classCount": 30,
+    "teacherName": "So’ppiyevaMuqaddas.'"
+  },
+  "3-G": {
+    "class": "3",
+    "classname": "3G",
+    "classCount": 29,
+    "teacherName": "AripovaSanobar'"
+  },
+  "3-I": {
+    "classCount": 30,
+    "class": "3I",
+    "teacherName": "XolmatovaGulnoza.'"
+  },
+  "3-J": {
+    "class": "3",
+    "classname": "3J",
+    "classCount": 34,
+    "teacherName": "SaydamatovaMaxmuda.'"
+  },
+  "3-V": {
+    "class": "3",
+    "classname": "3V",
+    "classCount": 30,
+    "teacherName": "QoraboyevaYulduz.'"
+  },
+  "4-A": {
+    "class": "4",
+    "classname": "4A",
+    "classCount": 32,
+    "teacherName": "XakimovaDilnoza.'"
+  },
+  "4-B": {
+    "class": "4",
+    "classname": "4B",
+    "classCount": 31,
+    "teacherName": "EshonqulovaFeruza.'"
+  },
+  "4-D": {
+    "classname": "4D",
+    "classCount": 31,
+    "class": "4",
+    "teacherName": "XaydarovaShaxnoza.'"
+  },
+  "4-E": {
+    "classname": "4E",
+    "classCount": 32,
+    "teacherName": "XasanovaDilnoza.'",
+    "class": "4"
+  },
+  "4-G": {
+    "classname": "4G",
+    "class": "4",
+    "classCount": 26,
+    "teacherName": "To’xtamatovaGulnoza.'"
+  },
+  "4-V": {
+    "classname": "4V",
+    "class": "4",
+    "classCount": 28,
+    "teacherName": "AbduraxmonovaMaqsuda.'"
+  },
+  "5-A": {
+    "classname": "5A",
+    "class": "5",
+    "classCount": 32,
+    "teacherName": "MaxkamovaDilnoza'"
+  },
+  "5-B": {
+    "classname": "5B",
+    "class": "5",
+    "classCount": 34,
+    "teacherName": "Ma’mirovaJumagul'"
+  },
+  "5-E": {
+    "classname": "5E",
+    "class": "5",
+    "classCount": 25,
+    "teacherName": "ErgashevaXilola'"
+  },
+  "5-G": {
+    "classname": "5G",
+    "class": "5",
+    "classCount": 28,
+    "teacherName": "SolijonovaGulnoza'"
+  },
+  "5-I": {
+    "classname": "5I",
+    "class": "5",
+    "classCount": 19,
+    "teacherName": "MavlonqulovaGulnoza'"
+  },
+  "5-J": {
+    "classname": "5J",
+    "class": "5",
+    "classCount": 26,
+    "teacherName": "DadaxonovaSanobar'"
+  },
+  "5-V": {
+    "classname": "5V",
+    "class": "5",
+    "classCount": 32,
+    "teacherName": "XoshimovaOzoda'"
+  },
+  "6-A": {
+    "classname": "6A",
+    "class": "6",
+    "classCount": 34,
+    "teacherName": "TojiyevaMuhayyo'"
+  },
+  "6-B": {
+    "classname": "6B",
+    "class": "6",
+    "classCount": 35,
+    "teacherName": "AzimovaGulmira'"
+  },
+  "6-E": {
+    "classname": "6E",
+    "class": "6",
+    "classCount": 26,
+    "teacherName": "BaxtiozinaAlmira'"
+  },
+  "6-G": {
+    "classname": "6G",
+    "class": "6",
+    "classCount": 34,
+    "teacherName": "AkramovaMaxfuza'"
+  },
+  "6-I": {
+    "classname": "6I",
+    "class": "6",
+    "classCount": 25,
+    "teacherName": "Mo’saxonovaGulmira'"
+  },
+  "6-J": {
+    "classname": "6J",
+    "class": "6",
+    "classCount": 26,
+    "teacherName": "DadajonovaMaxfuza'"
+  },
+  "6-V": {
+    "classname": "6V",
+    "class": "6",
+    "classCount": 36,
+    "teacherName": "MirzaxakimovaDiyora'"
+  },
+  "7-A": {
+    "classname": "7A",
+    "class": "7",
+    "classCount": 33,
+    "teacherName": "MadaminovaMadina'"
+  },
+  "7-B": {
+    "classname": "7B",  
+    "class": "7",
+    "classCount": 32,
+    "teacherName": "AbdullayevaFarida'"
+  },
+  "7-E": {
+    "classname": "7E",  
+    "class": "7",
+    "classCount": 21,
+    "teacherName": "SoliyevaNilufar'"
+  },
+  "7-G": {
+    "classname": "7G",  
+    "class": "7",
+    "classCount": 29,
+    "teacherName": "XadjayevaXilola'"
+  },
+  "7-I": {
+    "classname": "7I",
+    "class": "7",
+    "classCount": 28,
+    "teacherName": "XakimovaMuhayyo'"
+  },
+  "7-J": {
+    "classname": "7J",
+    "class": "7",
+    "classCount": 26,
+    "teacherName": "Turg’unboyevaDildora.'"
+  },
+  "7-V": {
+    "classname": "7V",
+    "class": "7",
+    "classCount": 30,
+    "teacherName": "XolmatovaMavjuda'"
+  },
+  "8-A": {
+    "classname": "8A",
+    "class": "8",
+    "classCount": 31,
+    "teacherName": "ZokirovaDilfuza'"
+  },
+  "8-B": {
+    "classname": "8B",
+    "class": "8",
+    "classCount": 32,
+    "teacherName": "IsomovaMarxabo'"
+  },
+  "8-D": {
+    "classname": "8D",
+    "class": "8",
+    "classCount": 30,
+    "teacherName": "SattorovaXilola'"
+  },
+  "8-E": {
+    "classname": "8E",
+    "class": "8",
+    "classCount": 26,
+    "teacherName": "Payg’ambarovaGulnoza'"
+  },
+  "8-G": {
+    "classname": "8G",
+    "class": "8",
+    "classCount": 25,
+    "teacherName": "DexqonovaHilola'"
+  },
+  "8-I": {
+    "classname": "8I",
+    "class": "8",
+    "classCount": 25,
+    "teacherName": "QodirjonovaNasiba'"
+  },
+  "8-J": {
+    "classname": "8J",
+    "class": "8",
+    "classCount": 28,
+    "teacherName": "G’ofurovaMuhayyo'"
+  },
+  "8-V": {
+    "classname": "8V",
+    "class": "8",
+    "classCount": 33,
+    "teacherName": "SobirovaMadina'"
+  },
+  "9-A": {
+    "classname": "9A",
+    "class": "9",
+    "classCount": 33,
+    "teacherName": "QambarovaSaida'"
+  },
+  "9-B": {
+    "classname": "9B",
+    "class": "9",
+    "classCount": 32,
+    "teacherName": "YuldashevaShaxnoza'"
+  },
+  "9-D": {
+    "classname": "9D",
+    "class": "9",
+    "classCount": 29,
+    "teacherName": "NurmatovaDilso’z'"
+  },
+  "9-E": {
+    "classname": "9E",
+    "class": "9",
+    "classCount": 27,
+    "teacherName": "QurbonovaMuqaddas'"
+  },
+  "9-G": {
+    "classname": "9G",
+    "class": "9",
+    "classCount": 29,
+    "teacherName": "XasanovaGulnora'"
+  },
+  "9-I": {
+    "classname": "9I",
+    "class": "9",
+    "classCount": 20,
+    "teacherName": "NorimovaShohida'"
+  },
+  "9-J": {
+    "classname": "9J",
+    "class": "9",
+    "classCount": 26,
+    "teacherName": "YuldashevAdxam'"
+  },
+  "9-V": {
+    "classname": "9V",
+    "class": "9",
+    "classCount": 26,
+    "teacherName": "SotvoldiyevaFeruza'"
+  },
+  "10-A": {
+    "classname": "10A",
+    "class": "10",
+    "classCount": 31,
+    "teacherName": "XasanovaNafisa'"
+  },
+  "10-B": {
+    "classname": "10B",
+    "class": "10",
+    "classCount": 33,
+    "teacherName": "QosimovaZuhra'"
+  },
+  "10-D": {
+    "classname": "10D",
+    "class": "10",
+    "classCount": 25,
+    "teacherName": "QoriyevaHilola'"
+  },
+  "10-E": {
+    "classname": "10E",
+    "class": "10",
+    "classCount": 25,
+    "teacherName": "AbduraxmonovaDiyora'"
+  },
+  "10-V": {
+    "classname": "10V",
+    "class": "10",
+    "classCount": 32,
+    "teacherName": "MaxmudovaDildora'"
+  },
+  "11-A": {
+    "class": "11",
+    "classname": "11A",
+    "classCount": 34,
+    "teacherName": "ShokirovaHurshida'"
+  },
+  "11-B": {
+    "classname": "11B",
+    "class": "11",
+    "classCount": 34,
+    "teacherName": "MamadaliyevaHayotxon'"
+  },
+  "11-E": {
+    "classname": "11E",
+    "class": "11",
+    "classCount": 26,
+    "teacherName": "TeshaboyevaZamira'"
+  },
+  "11-J": {
+    "classname": "11J",
+    "class": "11",
+    "classCount": 28,
+    "teacherName": "MamajonovaMuborak'"
+  },
+  "11-V": {
+    "classname": "11V",
+    "class": "11",
+    "classCount": 36,
+    "teacherName": "O'tanovaNodira"
+  }
+}
