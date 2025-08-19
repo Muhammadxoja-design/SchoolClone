@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 100%);
+  --foreground: hsl(210, 25%, 7.8431%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(210, 25%, 7.8431%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(210, 25%, 7.8431%);
+  --primary: hsl(203.8863, 88.2845%, 53.1373%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(240, 5.9%, 10%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215.4, 16.3%, 46.9%);
+  --accent: hsl(210, 40%, 96%);
+  --accent-foreground: hsl(222.2, 84%, 4.9%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(214.3, 31.8%, 91.4%);
+  --input: hsl(214.3, 31.8%, 91.4%);
+  --ring: hsl(203.8863, 88.2845%, 53.1373%);
+  --chart-1: hsl(203.8863, 88.2845%, 53.1373%);
+  --chart-2: hsl(250, 62%, 60%);
+  --chart-3: hsl(159, 100%, 50%);
+  --chart-4: hsl(45, 100%, 51%);
+  --chart-5: hsl(27, 87%, 67%);
+  --sidebar: hsl(0, 0%, 100%);
+  --sidebar-foreground: hsl(210, 25%, 7.8431%);
+  --sidebar-primary: hsl(203.8863, 88.2845%, 53.1373%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(210, 40%, 96%);
+  --sidebar-accent-foreground: hsl(222.2, 84%, 4.9%);
+  --sidebar-border: hsl(214.3, 31.8%, 91.4%);
+  --sidebar-ring: hsl(203.8863, 88.2845%, 53.1373%);
+  --radius: 0.75rem;
+  
+  /* School Management Colors */
+  --school-primary: hsl(203.8863, 88.2845%, 53.1373%);
+  --school-primary-dark: hsl(212, 100%, 45%);
+  --school-secondary: hsl(250, 62%, 60%);
+  --school-accent: hsl(159, 68%, 42%);
+  --school-slate-50: hsl(210, 40%, 98%);
+  --school-slate-100: hsl(210, 40%, 96%);
+  --school-slate-200: hsl(214.3, 31.8%, 91.4%);
+  --school-slate-500: hsl(215.4, 16.3%, 46.9%);
+  --school-slate-600: hsl(215, 19%, 35%);
+  --school-slate-700: hsl(215, 25%, 27%);
+  --school-slate-800: hsl(217, 33%, 17%);
+  --school-slate-900: hsl(222.2, 84%, 4.9%);
+}
+
+.dark {
+  --background: hsl(222.2, 84%, 4.9%);
+  --foreground: hsl(210, 40%, 98%);
+  --card: hsl(222.2, 84%, 4.9%);
+  --card-foreground: hsl(210, 40%, 98%);
+  --popover: hsl(222.2, 84%, 4.9%);
+  --popover-foreground: hsl(210, 40%, 98%);
+  --primary: hsl(210, 40%, 98%);
+  --primary-foreground: hsl(222.2, 84%, 4.9%);
+  --secondary: hsl(217.2, 32.6%, 17.5%);
+  --secondary-foreground: hsl(210, 40%, 98%);
+  --muted: hsl(217.2, 32.6%, 17.5%);
+  --muted-foreground: hsl(215, 20.2%, 65.1%);
+  --accent: hsl(217.2, 32.6%, 17.5%);
+  --accent-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(217.2, 32.6%, 17.5%);
+  --input: hsl(217.2, 32.6%, 17.5%);
+  --ring: hsl(212.7, 26.8%, 83.9%);
+  --chart-1: hsl(220, 70%, 50%);
+  --chart-2: hsl(160, 60%, 45%);
+  --chart-3: hsl(30, 80%, 55%);
+  --chart-4: hsl(280, 65%, 60%);
+  --chart-5: hsl(340, 75%, 55%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+  
+  .school-sidebar-active {
+    @apply text-primary bg-blue-50 font-medium;
+  }
+  
+  .school-sidebar-inactive {
+    @apply text-slate-600 hover:text-primary hover:bg-slate-50 transition-colors;
+  }
+}
+
+@layer components {
+  .school-gradient {
+    background: linear-gradient(135deg, var(--school-primary) 0%, var(--school-secondary) 100%);
+  }
+  
+  .school-card {
+    @apply bg-white rounded-xl shadow-sm border border-slate-200;
+  }
+  
+  .school-btn-primary {
+    @apply bg-primary text-white px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors font-medium;
+  }
+  
+  .school-btn-secondary {
+    @apply border border-slate-300 text-slate-700 px-4 py-2 rounded-lg hover:bg-slate-50 transition-colors;
+  }
+}
