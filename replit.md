@@ -11,7 +11,7 @@ Preferred communication style: Simple, everyday language.
 ## System Architecture
 
 ### Frontend Architecture
-- **Framework**: React 18 with TypeScript for type safety and component-based architecture
+- **Framework**: React 18 with JavaScript (JSX) for component-based architecture
 - **Routing**: Wouter for lightweight client-side routing
 - **State Management**: TanStack Query (React Query) for server state management and caching
 - **UI Components**: Radix UI primitives with shadcn/ui component library for consistent design
@@ -21,7 +21,7 @@ Preferred communication style: Simple, everyday language.
 
 ### Backend Architecture
 - **Runtime**: Node.js with Express.js framework for RESTful API endpoints
-- **Language**: TypeScript with ES modules for type safety and modern JavaScript features
+- **Language**: JavaScript with ES modules for modern JavaScript features
 - **Data Layer**: In-memory storage implementation with interface-based design for easy database migration
 - **API Design**: RESTful endpoints following conventional HTTP methods and status codes
 - **Error Handling**: Centralized error middleware with structured error responses
